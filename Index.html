@@ -4,13 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Título de tu Página</title>
+    <!-- MDB icon -->
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts Roboto -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+    />
+    <!-- MDB -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-image: url(Principal.jpg);
+            background-size: cover;
         }
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: #ffffff;
+        }
+        h4 {
+            text-align: center;
+            color: #ffffff;
+        }   
         img {
             max-width: 100%;
             height: auto;
@@ -51,13 +75,25 @@
      <nav class="navbar">
         <div class="navbar-brand">🏪 RDPM</div>
         <ul class="navbar-menu">
-            <li><a href="dashboard.php">Pagina 1</a></li>
-            <li><a href="productos.php">Pagina 2</a></li>
-            <li><a href="clientes.php">Pagina 3</a></li
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="Pagina1.html">Reservar</a></li>
+            <li><a href="Pagina2.html">Nosotros</a></li>
+            <li><a href="Pagina3.html">Contacto</a></li>
         </ul>
     </nav>
-    <h1>Pagina Principal</h1>
+    <h1>Disfruta del mejor tour de viajes</h1>
+    <!-- Jumbotron -->
+<div class="p-5 text-center bg-body-tertiary" style="background-image: url(fondods-de-viajes.jpg); background-size: cover;">
+  <h1 class="mb-3">El mejor destino</h1>
+  <h4 class="mb-4">...y hasta lo mas sorpendente    !</h4>
+  <a class="btn btn-primary btn-lg" href="https://mdbootstrap.com/learn/mdb-foundations/basics/introduction/"
+    role="button">Ver destinos</a>
+</div>
+<!-- Jumbotron -->
    
-    <img src="https://definicion.com/wp-content/uploads/2022/09/imagen.jpg" alt="Imagen de ejemplo">
+       <!-- MDB -->
+    <script type="text/javascript" src="js/mdb.umd.min.js"></script>
+    <!-- Custom scripts -->
+    <script type="text/javascript"></script>
 </body>
 </html>
